@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Construcciones y Remodelaciones | Servicios Profesionales</title>
+    <!-- Fuente moderna e industrial de Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Iconos de FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Estilos Personalizados -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Menú de Navegación -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon"><img src="Iconos/Casco.png" alt="Casco Logo" class="custom-logo-img"></span> Construcciones y Remodelaciones <span class="text-accent" style="font-size: 1.4em; font-weight: 800; margin-left: 4px;">TB</span>
+            </a>
+            
+            <nav class="navbar" id="navbar">
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="#inicio" class="nav-link">Inicio</a></li>
+                    <li class="nav-item"><a href="#nosotros" class="nav-link">Nosotros</a></li>
+                    <li class="nav-item"><a href="#servicios" class="nav-link">Servicios</a></li>
+                    <li class="nav-item"><a href="#galeria" class="nav-link">Galería</a></li>
+                    <li class="nav-item"><a href="#contacto" class="nav-link">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Inicio (Hero) -->
+    <section class="hero" id="inicio">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="hero-title">Construyendo tu visión con <span class="text-accent">Excelencia</span></h1>
+            <p class="hero-subtitle">Especialistas en obra civil, remodelación integral y plomería. Resultados duraderos para tus proyectos más exigentes.</p>
+            <a href="#contacto" class="btn btn-primary">Cotiza tu Proyecto</a>
+        </div>
+    </section>
+
+    <!-- Nosotros -->
+    <section class="about section-padding" id="nosotros">
+        <div class="container">
+            <div class="section-title-wrapper">
+                <h2 class="section-title">Sobre Nosotros</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Experiencia que construye confianza</h3>
+                    <p>Con más de 30 años de experiencia en el sector, somos líderes en brindar soluciones integrales de construcción, remodelación y mantenimiento corporativo y residencial.</p>
+                    <p>Nuestro compromiso es la calidad, la puntualidad y la satisfacción total del cliente en cada nivel de desarrollo de su proyecto.</p>
+                    <ul class="about-list">
+                        <li><i class="fa-solid fa-check text-accent"></i> Equipos altamente capacitados</li>
+                        <li><i class="fa-solid fa-check text-accent"></i> Materiales de primera calidad</li>
+                        <li><i class="fa-solid fa-check text-accent"></i> Tiempos de entrega garantizados</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <img src="Pictures/Equipo.jpeg" alt="Equipo de profesionales en construcción">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios (Grid) -->
+    <section class="services section-padding bg-light" id="servicios">
+        <div class="container">
+            <div class="section-title-wrapper">
+                <h2 class="section-title">Nuestros Servicios</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Servicio 1 -->
+                <div class="service-card theme-dark">
+                    <div class="service-icon">
+                        <img src="Iconos/Alanileria.png" alt="Obra Civil" class="custom-service-img">
+                    </div>
+                    <h3 class="service-title">Obra Civil</h3>
+                    <p class="service-desc">Construcción desde cero, cimentaciones, estructuras de concreto y acero con los más altos estándares de seguridad.</p>
+                </div>
+                
+                <!-- Servicio 2 -->
+                <div class="service-card theme-dark">
+                    <div class="service-icon">
+                        <img src="Iconos/Martillo.png" alt="Remodelación" class="custom-service-img">
+                    </div>
+                    <h3 class="service-title">Remodelación Integral</h3>
+                    <p class="service-desc">Transformamos tus espacios interiores y exteriores, optimizando la funcionalidad y estética de cada área.</p>
+                </div>
+                
+                <!-- Servicio 3 -->
+                <div class="service-card theme-dark">
+                    <div class="service-icon">
+                        <img src="Iconos/InstalacionesH.png" alt="Instalaciones Hidrosanitarias" class="custom-service-img">
+                    </div>
+                    <h3 class="service-title">Instalaciones Hidrosanitarias</h3>
+                    <p class="service-desc">Redes de plomería, drenaje y sistemas de agua a presión. Soluciones para evitar filtraciones y garantizar eficiencia.</p>
+                </div>
+                
+                <!-- Servicio 4 -->
+                <div class="service-card theme-dark">
+                    <div class="service-icon">
+                        <img src="Iconos/AcabadosRecubrimientos.png" alt="Acabados" class="custom-service-img">
+                    </div>
+                    <h3 class="service-title">Acabados y Recubrimientos</h3>
+                    <p class="service-desc">Pintura experta, instalación de pisos, impermeabilización y detalles finales que le darán vida a tu propiedad.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería -->
+    <section class="gallery section-padding" id="galeria">
+        <div class="container">
+            <div class="section-title-wrapper">
+                <h2 class="section-title">Proyectos Destacados</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="bathroom" style="cursor: pointer;">
+                    <img src="Pictures/bathroom.jpeg" alt="Baños">
+                    <div class="gallery-overlay"><span>Baños</span></div>
+                </div>
+                <div class="gallery-item" data-category="livingroom" style="cursor: pointer;">
+                    <img src="Pictures/LivingRoom.jpeg" alt="Salas">
+                    <div class="gallery-overlay"><span>Salas</span></div>
+                </div>
+                <div class="gallery-item" data-category="room" style="cursor: pointer;">
+                    <img src="Pictures/room.jpeg" alt="Habitaciones">
+                    <div class="gallery-overlay"><span>Habitaciones</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cobertura / Ubicación -->
+    <section class="coverage section-padding bg-light" id="ubicacion" style="text-align: center;">
+        <div class="container">
+            <div class="section-title-wrapper">
+                <h2 class="section-title">Cobertura de Servicio</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div style="max-width: 800px; margin: 0 auto; padding: 40px 20px; background: var(--primary-color); border-radius: 12px; box-shadow: 0 5px 20px rgba(0,0,0,0.2); border-bottom: 4px solid var(--accent-color); text-align: center;">
+                <img src="Iconos/Ubicacion.png" alt="Ubicación" class="custom-service-img" style="display: block; margin: 0 auto 20px auto; height: 80px;">
+                <h3 style="font-size: 1.6rem; color: var(--text-white); margin-bottom: 15px;">Servicio disponible en Ciudad de México y Estado de México</h3>
+                <p style="font-size: 1.2rem; color: #cbd5e1; font-weight: 400;">De <strong style="color:var(--text-white)">Iztapalapa</strong> hasta <strong style="color:var(--text-white)">Cuautitlán Izcalli</strong></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="contact section-padding" id="contacto">
+        <div class="container">
+            <div class="section-title-wrapper">
+                <h2 class="section-title">Contáctanos</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="contact-wrapper contact-center">
+                <div class="contact-info" style="text-align: center;">
+                    <img src="Iconos/Contacto.png" alt="Contacto" class="custom-service-img" style="display: block; margin: 0 auto 20px auto; height: 70px;">
+                    <h3>Escríbenos por WhatsApp</h3>
+                    <p style="font-size: 2rem; font-weight: 700; color: var(--accent-color); margin-top: 15px; letter-spacing: 1px;">+52 1 56 6435 0297</p>
+                    <p style="margin-top: 10px; color: #cbd5e1;">¡Estamos listos para atenderte!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container text-center">
+            <p>&copy; 2026 Construcciones y Remodelaciones TB. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/5215664350297?text=Hola,%20quisiera%20cotizar%20un%20proyecto." class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Modal de Galería -->
+    <div id="gallery-modal" class="modal">
+        <span class="modal-close">&times;</span>
+        <div class="modal-content">
+            <div id="modal-images-container" class="modal-images-grid">
+                <!-- Las imágenes se inyectarán aquí con JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts Javascript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
